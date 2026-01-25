@@ -1,0 +1,14 @@
+{
+  "caller_name": "Caller",
+  "phone_number": "+8526549632",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "The caller wants Om to know that they'd like to connect with him when he's available.",
+  "action": "📝 Review message and decide on callback",
+  "duration": "1m 31s",
+  "timestamp": "2025-12-08 13:29:51",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "The caller wants to connect with Om and discuss something, but the topic is not specified.",
+  "additional_notes": []
+}

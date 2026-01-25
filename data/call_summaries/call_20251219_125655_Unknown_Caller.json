@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+7419638525",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "The caller wants Om to know they called and are looking to catch up when Om is available.",
+  "action": "📝 Review message and decide on callback",
+  "duration": "0s",
+  "timestamp": "2025-12-19 12:56:55",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "The caller wants to connect with Om and discuss something related to finances or a potential business opportunity.",
+  "additional_notes": []
+}

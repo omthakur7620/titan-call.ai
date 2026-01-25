@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+8974561230",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "Om has been missing college for 2 days, and the caller wants to know the reason and have Om get in touch.",
+  "action": "📝 Review message and decide on callback",
+  "duration": "0s",
+  "timestamp": "2025-12-15 11:05:20",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "The caller wants to know why Om has been missing college for 2 days and wants Om to get in touch with them or the college to discuss the issue.",
+  "additional_notes": []
+}

@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+7852145235",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "The caller wants to reach Om, but the purpose is not specified.",
+  "action": "📝 Review message and decide on callback",
+  "duration": "0s",
+  "timestamp": "2025-12-19 13:02:34",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "The caller wants to connect with Om, but the specific reason is not mentioned.",
+  "additional_notes": []
+}

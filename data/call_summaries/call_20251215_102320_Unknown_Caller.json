@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+7531594563",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "The caller wants to discuss a job application requirement with Om tomorrow.",
+  "action": "📝 Review message and decide on callback",
+  "duration": "0s",
+  "timestamp": "2025-12-15 10:23:20",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "to discuss a job application requirement",
+  "additional_notes": []
+}

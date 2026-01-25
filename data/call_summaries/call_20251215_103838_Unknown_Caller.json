@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+7894561230",
+  "urgency": "LOW",
+  "status": "AVAILABLE",
+  "message": "The caller wants to speak with Om.",
+  "action": "📞 Om can call back at convenience",
+  "duration": "0s",
+  "timestamp": "2025-12-15 10:38:38",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "The caller wants to talk to Om.",
+  "additional_notes": []
+}

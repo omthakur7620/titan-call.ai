@@ -1,0 +1,79 @@
+{
+  "+919876543210": {
+    "name": "Krishna",
+    "relationship": "close_friend",
+    "background": "Childhood friend from college, works in tech startup, loves cricket and coding",
+    "company": "TechCorp India",
+    "location": "Mumbai",
+    "first_call_date": "2025-12-05 13:51:45",
+    "last_call_date": "2025-12-13 13:16:50",
+    "last_conversation_summary": "To connect with Om, possibly to discuss something or catch up.",
+    "total_calls": 7,
+    "urgency_history": [
+      "LOW",
+      "HIGH",
+      "LOW",
+      "LOW",
+      "LOW",
+      "LOW"
+    ],
+    "notes": "Always asks about Om's health first. Prefers evening calls. Very punctual.",
+    "tags": []
+  },
+  "+918888888888": {
+    "name": "Rajesh Kumar",
+    "relationship": "business_partner",
+    "background": "Co-founder of previous venture, now runs marketing agency. Very experienced in digital marketing.",
+    "company": "Digital Boost Agency",
+    "location": "Delhi",
+    "first_call_date": "2025-12-05 13:51:45",
+    "last_call_date": "2025-12-05 13:51:45",
+    "last_conversation_summary": "First call - introduced themselves",
+    "total_calls": 1,
+    "urgency_history": [],
+    "notes": "Very busy person, usually calls for urgent matters. Direct communicator.",
+    "tags": []
+  },
+  "+8528524562": {
+    "name": "Caller",
+    "relationship": "unknown",
+    "background": "First contact. To connect with Om, likely a personal or emotional connection",
+    "company": "",
+    "location": "Unknown",
+    "first_call_date": "2025-12-08 13:22:44",
+    "last_call_date": "2025-12-08 13:22:44",
+    "last_conversation_summary": "First call - introduced themselves",
+    "total_calls": 1,
+    "urgency_history": [],
+    "notes": "",
+    "tags": []
+  },
+  "+8526549632": {
+    "name": "Caller",
+    "relationship": "unknown",
+    "background": "First contact. The caller wants to connect with Om and discuss something, but the topic is not specified.",
+    "company": "",
+    "location": "Unknown",
+    "first_call_date": "2025-12-08 13:29:49",
+    "last_call_date": "2025-12-08 13:29:49",
+    "last_conversation_summary": "First call - introduced themselves",
+    "total_calls": 1,
+    "urgency_history": [],
+    "notes": "",
+    "tags": []
+  },
+  "+8524569635": {
+    "name": "Deepak",
+    "relationship": "unknown",
+    "background": "First contact. To reconnect with Om, a school friend",
+    "company": "",
+    "location": "Unknown",
+    "first_call_date": "2025-12-08 13:41:13",
+    "last_call_date": "2025-12-08 13:41:13",
+    "last_conversation_summary": "First call - introduced themselves",
+    "total_calls": 1,
+    "urgency_history": [],
+    "notes": "",
+    "tags": []
+  }
+}

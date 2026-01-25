@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+9321456789",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "Neha wants Om to connect with her when he's available.",
+  "action": "📝 Review message and decide on callback",
+  "duration": "0s",
+  "timestamp": "2025-12-15 10:41:46",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "The caller wants to connect with Om, likely for a casual conversation or catch-up.",
+  "additional_notes": []
+}

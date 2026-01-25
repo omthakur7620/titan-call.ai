@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+8965412365",
+  "urgency": "LOW",
+  "status": "IN_MEETING",
+  "message": "Caller conversation logged",
+  "action": "📝 Review message and decide on callback",
+  "duration": "0s",
+  "timestamp": "2025-12-19 13:17:35",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "Unknown",
+  "additional_notes": []
+}

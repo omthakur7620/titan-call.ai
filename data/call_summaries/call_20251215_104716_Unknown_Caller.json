@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+7418529630",
+  "urgency": "HIGH",
+  "status": "DRIVING",
+  "message": "Granny is in the hospital, it's a family emergency.",
+  "action": "⚡ Notify Om to pull over and call back ASAP",
+  "duration": "0s",
+  "timestamp": "2025-12-15 10:47:16",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "The caller wants Om to know about the family emergency and to call him back as soon as possible.",
+  "additional_notes": []
+}

@@ -1,0 +1,14 @@
+{
+  "caller_name": "Unknown Caller",
+  "phone_number": "+8080123567",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "Call failed - unable to capture caller's message",
+  "action": "📝 Review message and decide on callback",
+  "duration": "45s",
+  "timestamp": "2025-12-08 13:10:43",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "Call was disconnected or audio capture failed",
+  "additional_notes": []
+}

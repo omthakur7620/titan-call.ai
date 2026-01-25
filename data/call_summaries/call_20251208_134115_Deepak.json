@@ -1,0 +1,14 @@
+{
+  "caller_name": "Deepak",
+  "phone_number": "+8524569635",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "Deepak wants Om to connect with him whenever he is available",
+  "action": "📝 Review message and decide on callback",
+  "duration": "2m 34s",
+  "timestamp": "2025-12-08 13:41:15",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "To reconnect with Om, a school friend",
+  "additional_notes": []
+}

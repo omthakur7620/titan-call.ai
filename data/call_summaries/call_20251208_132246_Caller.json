@@ -1,0 +1,14 @@
+{
+  "caller_name": "Caller",
+  "phone_number": "+8528524562",
+  "urgency": "LOW",
+  "status": "DRIVING",
+  "message": "The caller wants to connect with Om, possibly to feel closer to home and loved ones",
+  "action": "📝 Review message and decide on callback",
+  "duration": "47s",
+  "timestamp": "2025-12-08 13:22:46",
+  "relationship": "unknown",
+  "is_known_caller": false,
+  "conversation_summary": "To connect with Om, likely a personal or emotional connection",
+  "additional_notes": []
+}
